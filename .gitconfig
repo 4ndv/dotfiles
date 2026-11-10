@@ -5,3 +5,5 @@
 	purr = pull --rebase
 [init]
 	defaultBranch = main
+[core]
+	excludesFile = ~/.gitignore
