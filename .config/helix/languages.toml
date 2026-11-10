@@ -15,6 +15,9 @@ name = "ruby"
 auto-format = true
 language-servers = ["ruby-lsp", "solargraph", "rubocop"]
 
+[language-server.ruby-lsp.config]
+addonSettings = { "Ruby LSP Rails" = { enablePendingMigrationsPrompt = false } }
+
 [[language]]
 name = "markdown"
 language-servers = ["marksman", "markdown-oxide", "harper-ls"]
