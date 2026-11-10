@@ -13,7 +13,11 @@ if [ "$system_type" = "Darwin" ]; then
   fi
 fi
 
+echo "Setting fish as a login shell"
+echo $(which fish) | sudo tee -a /etc/shells
+chsh -s $(which fish)
+
 echo "Launching fish boostrap"
 fish $HOME/.config/yadm/bootstrap.fish
 
-echo "[!] Change your shell to fish now and restart the terminal"
+echo "[!] Shell was changed, restart the terminal"
