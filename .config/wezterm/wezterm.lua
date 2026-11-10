@@ -6,6 +6,9 @@ local is_linux = function()
   return wezterm.target_triple:find("linux") ~= nil
 end
 
+-- Fixes issues with new macOS
+config.window_decorations = "MACOS_USE_BACKGROUND_COLOR_AS_TITLEBAR_COLOR|TITLE|RESIZE"
+
 -- waiting for scaling to be fixed for that to properly work
 -- if is_linux() then
 --   config.window_decorations = "INTEGRATED_BUTTONS|RESIZE"
