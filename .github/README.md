@@ -5,6 +5,7 @@ dotfiles
 
 - yadm
 - fish
+- bat
 - lazygit
 - yazi
 - fzf
@@ -24,7 +25,7 @@ dotfiles
 ## Arch
 
 ```bash
-pacman -S base-devel git curl yadm fish lazygit fzf zoxide fd ripgrep # Minimal
+pacman -S base-devel git curl yadm fish bat lazygit fzf zoxide fd ripgrep # Minimal
 pacman -S rustup zellij yazi # Extra
 pacman -S ttf-jetbrains-mono # Desktop
 paru -S helix-editor-git scooter # Extra, requires aur helper
