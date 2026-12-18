@@ -6,8 +6,14 @@ local is_linux = function()
   return wezterm.target_triple:find("linux") ~= nil
 end
 
--- Fixes issues with new macOS
-config.window_decorations = "MACOS_USE_BACKGROUND_COLOR_AS_TITLEBAR_COLOR|TITLE|RESIZE"
+local is_darwin = function()
+  return wezterm.target_triple:find("darwin") ~= nil
+end
+
+if is_darwin() then
+  -- Fixes issues with new macOS
+  config.window_decorations = "MACOS_USE_BACKGROUND_COLOR_AS_TITLEBAR_COLOR|TITLE|RESIZE"
+end
 
 -- waiting for scaling to be fixed for that to properly work
 -- if is_linux() then
