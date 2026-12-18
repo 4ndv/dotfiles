@@ -1,0 +1,11 @@
+{
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "deepseek-v4.1-flash",
+  "defaultThinkingLevel": "high",
+  "theme": "dark",
+  "radiusIntroShown": true,
+  "packages": [
+    "npm:pi-ask-user"
+  ]
+}
